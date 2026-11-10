@@ -13,7 +13,7 @@ class FooterView {
     };
     #addContact() {
         let p = document.createElement("p");
-        p.innerText = "Elektron poçta: Çavandoz@proton.me";
+        p.innerText = "Elektron poçta: Chavandoz@proton.me";
         this.#parentElement.append(p);
     }
     renderFooter() {
